@@ -28,7 +28,7 @@ class MainActivity : AppCompatActivity() {
         recyclerView.layoutManager = LinearLayoutManager(this)
         recyclerView.adapter = PurchaselyWidgetAdapter(
             itemCount = 30,
-            placementId = "widgetpageslistesPlacement"
+            placementId = "" // TODO: Add placement id here
         )
         
         // Handle window insets to respect system bars
